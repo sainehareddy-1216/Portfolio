@@ -1,16 +1,35 @@
-# React + Vite
+# 🚀 Portfolio Website - Sai Neha Reddy Thupally
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 👩‍💻 About
+This is my personal portfolio website built using React.js. It showcases my skills, projects, and contact information as a Java Full Stack Developer.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Responsive design
+- About section
+- Skills section
+- Projects showcase
+- Resume download
+- Contact information
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-## React Compiler
+## 📂 Projects Included
+- LeadFlow CRM (Full Stack Project)
+- Jaish Authentic Kitchen (Frontend Project)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📧 Contact
+- Email: sainehak1016@gmail.com  
+- Phone: +91 7661002767  
+- LinkedIn: [Profile](https://www.linkedin.com/in/sai-neha-reddy-thupally-094377326)  
+- GitHub: https://github.com/sainehareddy-1216
 
-## Expanding the ESLint configuration
+## 🚀 Deployment
+Hosted on Vercel
+Link: https://portfolio-weld-omega-64.vercel.app/
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⭐ Built for Future Interns Task 1 (2026)
